@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Bruno — ylivebr">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0a0f"/>
+      <stop offset="0.55" stop-color="#16060a"/>
+      <stop offset="1" stop-color="#2b050d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e50914" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#e50914" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff2e3e"/>
+      <stop offset="1" stop-color="#8f0a16"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <ellipse cx="600" cy="330" rx="560" ry="220" fill="url(#glow)"/>
+
+  <!-- film strips -->
+  <g fill="#ffffff" opacity="0.10">
+    <rect x="0" y="0" width="1200" height="26"/>
+    <rect x="0" y="294" width="1200" height="26"/>
+  </g>
+  <g fill="#0a0a0f">
+    <g id="holes">
+      <rect x="18" y="6" width="26" height="14" rx="3"/><rect x="78" y="6" width="26" height="14" rx="3"/>
+      <rect x="138" y="6" width="26" height="14" rx="3"/><rect x="198" y="6" width="26" height="14" rx="3"/>
+      <rect x="258" y="6" width="26" height="14" rx="3"/><rect x="318" y="6" width="26" height="14" rx="3"/>
+      <rect x="378" y="6" width="26" height="14" rx="3"/><rect x="438" y="6" width="26" height="14" rx="3"/>
+      <rect x="498" y="6" width="26" height="14" rx="3"/><rect x="558" y="6" width="26" height="14" rx="3"/>
+      <rect x="618" y="6" width="26" height="14" rx="3"/><rect x="678" y="6" width="26" height="14" rx="3"/>
+      <rect x="738" y="6" width="26" height="14" rx="3"/><rect x="798" y="6" width="26" height="14" rx="3"/>
+      <rect x="858" y="6" width="26" height="14" rx="3"/><rect x="918" y="6" width="26" height="14" rx="3"/>
+      <rect x="978" y="6" width="26" height="14" rx="3"/><rect x="1038" y="6" width="26" height="14" rx="3"/>
+      <rect x="1098" y="6" width="26" height="14" rx="3"/><rect x="1158" y="6" width="26" height="14" rx="3"/>
+    </g>
+    <use href="#holes" y="288"/>
+  </g>
+
+  <!-- play button -->
+  <g transform="translate(600 92)">
+    <circle r="34" fill="none" stroke="url(#red)" stroke-width="3"/>
+    <path d="M-10 -15 L18 0 L-10 15 Z" fill="#ff2e3e"/>
+  </g>
+
+  <text x="600" y="196" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="10" fill="#ffffff">BRUNO</text>
+  <rect x="470" y="216" width="260" height="4" rx="2" fill="url(#red)"/>
+  <text x="600" y="256" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" letter-spacing="4" fill="#f3c1c6">DESENVOLVEDOR</text>
+  <text x="600" y="284" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#9b8f94">@ylivebr</text>
+</svg>
